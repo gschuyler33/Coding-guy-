@@ -1,0 +1,9 @@
+city = input("Enter a city: ")
+
+import requests
+
+api_key = "31153bd104043944f9a8887b5b743024"
+URL = f"http://api.openweathermap.org/data/2.5/weather?q={city}&appid={api_key}&units=imperial"
+
+response = requests.get(URL)
+data = response.json()
